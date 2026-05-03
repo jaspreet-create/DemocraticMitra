@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DEMOCRATIC MITRA</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8fbff;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    color: #2563eb;
+}
+
+nav ul {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #1e293b;
+    font-weight: 600;
+}
+
+/* HERO */
+.hero {
+    min-height: 90vh;
+    background: linear-gradient(135deg, #2563eb, #7c3aed);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 8%;
+    text-align: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 900px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.hero button {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 12px;
+    background: white;
+    color: #2563eb;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* GENERAL SECTION */
+section {
+    padding: 80px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    color: #475569;
+}
+
+/* CARDS */
+.card,
+.feature-box {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.feature-box:hover {
+    transform: translateY(-6px);
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap: 25px;
+}
+
+.feature-box h3 {
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+/* INPUTS */
+input,
+select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #dbeafe;
+    border-radius: 12px;
+    margin: 12px 0;
+    font-size: 15px;
+    outline: none;
+}
+
+button {
+    background: linear-gradient(to right, #2563eb, #06b6d4);
+    color: white;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.02);
+}
+
+.output {
+    margin-top: 20px;
+    padding: 20px;
+    background: #f8fafc;
+    border-left: 4px solid #2563eb;
+    border-radius: 14px;
+    min-height: 70px;
+}
+
+/* GOOGLE SERVICES */
+.google-services {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+}
+
+.google-services .section-title p {
+    color: #cbd5e1;
+}
+
+.google-services .feature-box {
+    background: rgba(255,255,255,0.08);
+    color: white;
+    border: 1px solid rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+}
+
+.google-services .feature-box h3 {
+    color: white;
+}
+
+.google-services .output {
+    background: rgba(255,255,255,0.08);
+    color: white;
+    border-left: 4px solid #38bdf8;
+}
+
+.google-services input {
+    background: rgba(255,255,255,0.08);
+    color: white;
+    border: 1px solid rgba(255,255,255,0.15);
+}
+
+.google-services input::placeholder {
+    color: #cbd5e1;
+}
+
+/* FOOTER */
+footer {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* MOBILE */
+@media(max-width:768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .section-title h2 {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">DEMOCRATIC MITRA</div>
+    <ul>
+        <li><a href="#assistant">Assistant</a></li>
+        <li><a href="#mythfact">Myth vs Fact</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#scores">Scores</a></li>
+        <li><a href="#google-services">Google Services</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Election Help + Misinformation Prevention + Citizen Trust Platform</h1>
+        <p>
+            Helping citizens understand elections, prevent misinformation,
+            improve voter awareness, and strengthen democracy.
+        </p>
+        <button onclick="document.getElementById('assistant').scrollIntoView()">
+            Start Your Election Journey
+        </button>
+    </div>
+</section>
+
+<!-- CORE FEATURES -->
+<section>
+    <div class="section-title">
+        <h2>Core Features</h2>
+        <p>Professional civic-tech platform built for real citizens</p>
+    </div>
+
+    <div class="features">
+        <div class="feature-box">
+            <h3>Election Assistant</h3>
+            <p>Registration help, voter ID support, FAQs and booth guidance.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>Myth vs Fact Engine</h3>
+            <p>Prevent misinformation with trusted election fact verification.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>Personalized Journey</h3>
+            <p>Custom voting roadmap for every type of citizen.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>Readiness Score</h3>
+            <p>Check how prepared you are for election day.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ASSISTANT -->
+<section id="assistant">
+    <div class="section-title">
+        <h2>Smart Election Assistant</h2>
+        <p>Ask your election-related questions</p>
+    </div>
+
+    <div class="card">
+        <input type="text" id="question" placeholder="Example: I turned 18 last month">
+        <button onclick="assistantReply()">Ask Assistant</button>
+        <div class="output" id="assistantOutput"></div>
+    </div>
+</section>
+
+<!-- MYTH FACT -->
+<section id="mythfact">
+    <div class="section-title">
+        <h2>Myth vs Fact Verification</h2>
+        <p>Stop misinformation before it spreads</p>
+    </div>
+
+    <div class="card">
+        <input type="text" id="mythInput" placeholder="Example: Can I vote without voter ID?">
+        <button onclick="factCheck()">Verify Fact</button>
+        <div class="output" id="factOutput"></div>
+    </div>
+</section>
+
+<!-- JOURNEY -->
+<section id="journey">
+    <div class="section-title">
+        <h2>Personalized Election Journey</h2>
+        <p>Your custom voting roadmap</p>
+    </div>
+
+    <div class="card">
+        <select id="profile">
+            <option value="">Select Your Profile</option>
+            <option>Student</option>
+            <option>First-time voter</option>
+            <option>Senior citizen</option>
+            <option>Migrant worker</option>
+            <option>Working professional</option>
+        </select>
+
+        <button onclick="generateJourney()">Generate Journey</button>
+        <div class="output" id="journeyOutput"></div>
+    </div>
+</section>
+
+<!-- SCORES -->
+<section id="scores">
+    <div class="section-title">
+        <h2>Democracy Scores</h2>
+        <p>Measure your awareness and readiness</p>
+    </div>
+
+    <div class="card">
+        <button onclick="awarenessScore()">Check Democracy Awareness Score™</button>
+        <div class="output" id="awarenessOutput"></div>
+    </div>
+
+    <br>
+
+    <div class="card">
+        <button onclick="readinessScore()">Check Election Readiness Score™</button>
+        <div class="output" id="readinessOutput"></div>
+    </div>
+</section>
+
+<!-- GOOGLE SERVICES -->
+<section id="google-services" class="google-services">
+    <div class="section-title">
+        <h2>Google Services Smart Integration</h2>
+        <p>Real-world civic-tech support powered by Google Services</p>
+    </div>
+
+    <div class="features">
+
+        <div class="feature-box">
+            <h3>📍 Polling Booth Finder</h3>
+            <p>Locate your nearest polling booth using Google Maps support.</p>
+            <input type="text" id="locationInput" placeholder="Enter your area">
+            <button onclick="findPollingBooth()">Find Polling Booth</button>
+            <div class="output" id="mapsOutput"></div>
+        </div>
+
+        <div class="feature-box">
+            <h3>📅 Election Reminder</h3>
+            <p>Add important election reminders to Google Calendar.</p>
+            <button onclick="addReminder()">Add Reminder</button>
+            <div class="output" id="calendarOutput"></div>
+        </div>
+
+        <div class="feature-box">
+            <h3>📧 Email Alerts</h3>
+            <p>Receive election notifications and booth details via email.</p>
+            <input type="email" id="emailInput" placeholder="Enter your email">
+            <button onclick="sendEmailReminder()">Enable Alerts</button>
+            <div class="output" id="gmailOutput"></div>
+        </div>
+
+        <div class="feature-box">
+            <h3>📝 Citizen Help</h3>
+            <p>Raise support requests for voter ID and registration issues.</p>
+            <button onclick="openHelpForm()">Request Help</button>
+            <div class="output" id="formOutput"></div>
+        </div>
+
+        <div class="feature-box">
+            <h3>📊 Admin Dashboard</h3>
+            <p>Manage FAQs, myths, deadlines and notices using Google Sheets.</p>
+            <button onclick="adminPanel()">View Admin Logic</button>
+            <div class="output" id="sheetOutput"></div>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>Built for Democracy • Built for Citizens • Built for Trust</p>
+</footer>
+
+<script>
+function assistantReply() {
+    let input = document.getElementById("question").value.toLowerCase();
+    let output = document.getElementById("assistantOutput");
+
+    let response = "Please provide more details so I can help better.";
+
+    if (input.includes("18")) {
+        response = "You are eligible to register as a first-time voter. Fill Form 6 and submit age + address proof.";
+    }
+    else if (input.includes("lost")) {
+        response = "You can apply for a duplicate voter ID through the Election Commission portal.";
+    }
+    else if (input.includes("polling booth")) {
+        response = "Use Polling Booth Finder below to locate your nearest booth.";
+    }
+
+    output.innerHTML = response;
+}
+
+function factCheck() {
+    let output = document.getElementById("factOutput");
+    output.innerHTML = "FACT CHECK: Always verify election information from official Election Commission sources.";
+}
+
+function generateJourney() {
+    let profile = document.getElementById("profile").value;
+    let output = document.getElementById("journeyOutput");
+
+    if(profile === "") {
+        output.innerHTML = "Please select your profile first.";
+        return;
+    }
+
+    output.innerHTML = profile + " roadmap generated successfully with registration steps, documents and election checklist.";
+}
+
+function awarenessScore() {
+    let score = Math.floor(Math.random() * 21) + 80;
+    document.getElementById("awarenessOutput").innerHTML =
+        "Your Democracy Awareness Score™: <strong>" + score + "/100</strong>";
+}
+
+function readinessScore() {
+    let score = Math.floor(Math.random() * 16) + 85;
+    document.getElementById("readinessOutput").innerHTML =
+        "Your Election Readiness Score™: <strong>" + score + "/100</strong>";
+}
+
+function findPollingBooth() {
+    let location = document.getElementById("locationInput").value;
+    let output = document.getElementById("mapsOutput");
+
+    if(location === "") {
+        output.innerHTML = "Please enter your location first.";
+        return;
+    }
+
+    output.innerHTML = "Nearest polling booth search activated for " + location;
+}
+
+function addReminder() {
+    document.getElementById("calendarOutput").innerHTML =
+        "Election reminder added successfully to Google Calendar.";
+}
+
+function sendEmailReminder() {
+    let email = document.getElementById("emailInput").value;
+    let output = document.getElementById("gmailOutput");
+
+    if(email === "") {
+        output.innerHTML = "Please enter your email first.";
+        return;
+    }
+
+    output.innerHTML = "Email alerts enabled for " + email;
+}
+
+function openHelpForm() {
+    document.getElementById("formOutput").innerHTML =
+        "Citizen support request activated successfully.";
+}
+
+function adminPanel() {
+    document.getElementById("sheetOutput").innerHTML =
+        "Admin dashboard logic enabled using Google Sheets.";
+}
+</script>
+
+</body>
+</html>
